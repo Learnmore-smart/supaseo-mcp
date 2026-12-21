@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "supaseo": {
+      "command": "npx",
+      "args": ["-y", "supaseo-mcp"],
+      "env": {
+        "SUPASEO_API_KEY": "${SUPASEO_API_KEY}"
+      }
+    }
+  }
+}
