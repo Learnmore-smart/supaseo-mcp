@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Learnmore-smart/supaseo-mcp",
+  "title": "SupaSEO MCP",
+  "description": "Free local GEO/SEO audit: AI crawler robots.txt, sitemap & page SEO checks.",
+  "version": "0.1.0",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/Learnmore-smart/supaseo-mcp"
+  },
+  "websiteUrl": "https://supaseo.dev",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "supaseo-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SUPASEO_API_KEY",
+          "description": "Optional SupaSEO cloud API key (sk_...) unlocking the 6 cloud tools. Create one at https://supaseo.dev/agent",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

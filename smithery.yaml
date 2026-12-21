@@ -1,0 +1,14 @@
+runtime: container
+build:
+  dockerfile: Dockerfile
+  dockerBuildPath: "."
+startCommand:
+  type: http
+  exampleConfig: {}
+  configSchema:
+    type: object
+    properties:
+      SUPASEO_API_KEY:
+        type: string
+        description: Optional SupaSEO cloud API key unlocking the 6 cloud tools
+    required: []
