@@ -1,5 +1,9 @@
 # supaseo-mcp
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp/badge)](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp)
+
+Try **supaseo-mcp** before installing on [Glama](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp) to browse the server's tools, check its quality score, and test it online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
 **Free, open-source (MIT) GEO/SEO technical audit MCP server** — check whether AI answer engines (ChatGPT, Perplexity, Claude, Google, Bing) can actually crawl, read, and cite your site, right from your AI coding assistant or agent.
 
 - **100% free local layer**: 4 audit tools that run entirely on your machine. No API key, no account, no cost, no data leaves your machine except the audited site's own public pages.

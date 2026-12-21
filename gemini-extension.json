@@ -1,0 +1,14 @@
+{
+  "name": "supaseo-mcp",
+  "version": "0.1.0",
+  "description": "Free open-source GEO/SEO technical audit MCP server (16 AI crawler robots.txt & llms.txt checks, XML sitemap health, raw SSR Meta/JSON-LD/structure audit) with optional SupaSEO Cloud AI citation tracking.",
+  "mcpServers": {
+    "supaseo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "supaseo-mcp"
+      ]
+    }
+  }
+}
