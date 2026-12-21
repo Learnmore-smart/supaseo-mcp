@@ -1,5 +1,7 @@
 # supaseo-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-learnmore-smart-supaseo-mcp-97101ca4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-learnmore-smart-supaseo-mcp-97101ca4)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp/badge)](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp)
 
 Try **supaseo-mcp** before installing on [Glama](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp) to browse the server's tools, check its quality score, and test it online using [MCP Inspector](https://glama.ai/mcp/inspector).
