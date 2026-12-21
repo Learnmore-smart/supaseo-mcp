@@ -45,7 +45,7 @@ describe("manifest consistency", () => {
   it("package metadata is correct", () => {
     expect(pkg.license).toBe("MIT");
     expect(pkg.type).toBe("module");
-    expect(pkg.bin["supaseo-mcp"]).toBe("./dist/cli.js");
+    expect(pkg.bin["supaseo-mcp"]).toBe("dist/cli.js");
     expect(pkg.engines.node).toBe(">=20");
     expect(pkg.files).toEqual(["dist", "README.md", "LICENSE", "server.json"]);
   });
