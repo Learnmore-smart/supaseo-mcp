@@ -1,6 +1,7 @@
 # supaseo-mcp
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp/badge)](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/learnmore-smart-supaseo-mcp-hupatc?v=378b11289c2f12052daf5f16d7a79d07)](https://m8ven.ai/mcp/learnmore-smart-supaseo-mcp-hupatc?s=readme)
 
 Try **supaseo-mcp** before installing on [Glama](https://glama.ai/mcp/servers/Learnmore-smart/supaseo-mcp) to browse the server's tools, check its quality score, and test it online using [MCP Inspector](https://glama.ai/mcp/inspector).
 
